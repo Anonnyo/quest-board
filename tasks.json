@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "quests": [
+    {
+      "id": "rafat-course-next-module",
+      "title": "Finish next module of Rafat Bhai's course",
+      "why": "Every module finished is a skill sharpened. Keep the blade moving.",
+      "notes": "Watch the lessons, do the exercises, write down one thing learned.",
+      "category": "main",
+      "priority": "high",
+      "legendary": true,
+      "created": "2026-11-30",
+      "rev": 1
+    },
+    {
+      "id": "aged-care-sql-project",
+      "title": "Aged-care SQL data project",
+      "why": "A real portfolio project that proves I can turn messy data into answers.",
+      "notes": "Clean the data, write the key queries, publish a short write-up.",
+      "category": "main",
+      "priority": "high",
+      "legendary": true,
+      "created": "2026-11-30",
+      "rev": 1
+    },
+    {
+      "id": "fix-linkedin-profile",
+      "title": "Fix LinkedIn profile",
+      "why": "The first thing recruiters see. Make it say who I'm becoming.",
+      "notes": "Headline, About section, featured projects, fresh photo.",
+      "category": "side",
+      "priority": "medium",
+      "created": "2026-11-30",
+      "rev": 1
+    },
+    {
+      "id": "daily-github-commit",
+      "title": "Make at least one small GitHub commit",
+      "why": "Small daily swings build the green wall.",
+      "category": "daily",
+      "priority": "medium",
+      "created": "2026-11-30",
+      "rev": 1
+    },
+    {
+      "id": "daily-meals-protein",
+      "title": "Two proper meals + protein shake",
+      "why": "A warrior runs on fuel. No skipping.",
+      "category": "daily",
+      "priority": "high",
+      "created": "2026-11-30",
+      "rev": 1
+    }
+  ]
+}
